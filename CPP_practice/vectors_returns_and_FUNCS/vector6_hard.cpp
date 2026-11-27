@@ -9,8 +9,8 @@ bool is_palindrome(std::string text) {
   
   std::string reversed_text;
   
-  for (int i = text.size() - 1; i >= 0; i--) {
-    reversed_text += text[i];
+  for (std::string::size_type i = text.size(); i > 0; i--) {
+    reversed_text += text[i - 1];
   }
   
   if (reversed_text == text) {

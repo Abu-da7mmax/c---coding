@@ -5,7 +5,7 @@ class Car{
     public:
         string make;
         string model;
-        int year;
+        int year = 0;
         string color;
     Car(){
      

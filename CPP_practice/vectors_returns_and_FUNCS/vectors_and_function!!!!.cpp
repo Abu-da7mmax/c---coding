@@ -19,7 +19,7 @@ int main() {
     char user_input;
   std::cout << "The first three multiples of 8 are:\n";
   std::cout << "do you wanna have some fun?" << "\n";
-  std::cin >> user_input;
+  if (!(std::cin >> user_input)) return 1;
 
   if (user_input == 'y') {
     std::cout << "Great! Let's have some fun.\n";

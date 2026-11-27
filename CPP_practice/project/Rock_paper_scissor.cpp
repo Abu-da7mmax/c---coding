@@ -1,10 +1,11 @@
 // Hello ladies and gentelmen in this code program you'll be shocked by how hard it is to live a simple life now stay tuned.
 #include <iostream>
-#include <stdlib.h>
+#include <cstdlib>
+#include <ctime>
 int main() {
-srand (time(NULL));
+std::srand(std::time(nullptr));
 
-int computer = rand() % 3 + 1;
+int computer = std::rand() % 3 + 1;
 
 int user = 0;
 
@@ -18,7 +19,10 @@ std::cout << "3) scissor\n";
 
 std::cout << "shoot! ";
 
-std::cin >> user;
+if (!(std::cin >> user) || user < 1 || user > 3) {
+  std::cout << "Choose 1, 2, or 3.\n";
+  return 1;
+}
 
 if(user == computer) {
   std::cout << "Its a tie!";

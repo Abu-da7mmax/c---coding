@@ -8,12 +8,12 @@ int main() {
 
   std::cout << "I have a number 1-10.\n";
   std::cout << "Please guess it: ";
-  std::cin >> guess;
+  if (!(std::cin >> guess)) return 1;
  
   // Write a while loop here:
   while(guess != 8 && tries <50) {
     std::cout << "Wrong guess bud try again \n";
-    std::cin >> guess;
+    if (!(std::cin >> guess)) return 1;
 
     tries++;
   }

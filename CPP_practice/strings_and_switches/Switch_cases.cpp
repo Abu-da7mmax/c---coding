@@ -14,10 +14,10 @@ int main() {
 int planet;
 std::cout << "But before we go further more Please fill in the blanks below\n";
  std::cout << "Enter your earth weight\n";
-  std::cin >> weight;
+  if (!(std::cin >> weight)) return 1;
 
 std::cout << "Enter the planet number you want\n";
-  std::cin >> planet;
+  if (!(std::cin >> planet)) return 1;
 switch (planet){
 
 case 1:

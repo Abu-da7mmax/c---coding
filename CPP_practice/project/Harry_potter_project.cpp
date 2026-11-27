@@ -1,4 +1,5 @@
 #include <iostream>
+#include <string>
 
 int main() {
 
@@ -23,7 +24,10 @@ int main() {
   std::cout << "  4) The Bold\n\n";
 
   std::cout << "Enter your answer (1-4): ";
-  std::cin >> answer1;
+  if (!(std::cin >> answer1) || answer1 < 1 || answer1 > 4) {
+    std::cout << "Invalid input\n";
+    return 1;
+  }
 
   if (answer1 == 1)
     hufflepuff++;
@@ -42,7 +46,10 @@ int main() {
   std::cout << "  2) Dusk\n\n";
 
   std::cout << "Enter your answer (1-2): ";
-  std::cin >> answer2;
+  if (!(std::cin >> answer2) || answer2 < 1 || answer2 > 2) {
+    std::cout << "Invalid input\n";
+    return 1;
+  }
 
   if (answer2 == 1)
   {
@@ -58,12 +65,6 @@ int main() {
     slytherin++;
 
   }
-  else
-  {
-
-    std::cout << "Invalid input\n";
-
-  }
 
   // ~~~~~~~~~~ Question 3 ~~~~~~~~~~
 
@@ -75,7 +76,10 @@ int main() {
   std::cout << "  4) The drum\n\n";
 
   std::cout << "Enter your answer (1-4): ";
-  std::cin >> answer3;
+  if (!(std::cin >> answer3) || answer3 < 1 || answer3 > 4) {
+    std::cout << "Invalid input\n";
+    return 1;
+  }
 
   if (answer3 == 1)
     slytherin++;
@@ -96,7 +100,10 @@ int main() {
   std::cout << "  4) The cobbled street lined (ancient buildings)\n\n";
 
   std::cout << "Enter your answer (1-4): ";
-  std::cin >> answer4;
+  if (!(std::cin >> answer4) || answer4 < 1 || answer4 > 4) {
+    std::cout << "Invalid input\n";
+    return 1;
+  }
 
   if (answer4 == 1)
     hufflepuff++;
@@ -117,6 +124,7 @@ int main() {
   if (gryffindor > max)
   {
 
+    max = gryffindor;
     house = "Gryffindor";
 
   }
@@ -125,6 +133,7 @@ int main() {
   {
 
     
+    max = hufflepuff;
     house = "Hufflepuff";
 
   }
@@ -133,6 +142,7 @@ int main() {
   {
 
    
+    max = ravenclaw;
     house = "Ravenclaw";
 
   }

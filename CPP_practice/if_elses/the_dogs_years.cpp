@@ -5,7 +5,7 @@ int main () {
 int dog_age = 0;
 
 std::cout << "Enter the dog's age: ";
-std::cin >> dog_age;
+if (!(std::cin >> dog_age)) return 1;
 
 if (dog_age < 0) {
     cout << "Age cannot be negative." << std::endl;
@@ -16,7 +16,7 @@ if (dog_age < 0) {
 } else if (dog_age == 2) {
     cout << "The dog is 24 years old in human years." << std::endl;
 } else {
-    int human_years = 24 + (dog_age - 2) * 4;
+    long long human_years = 24 + (dog_age - 2) * 4LL;
     std::cout << "The dog is " << human_years << " years old in human years." << std::endl;
 
 }

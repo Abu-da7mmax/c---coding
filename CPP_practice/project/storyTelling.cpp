@@ -21,14 +21,14 @@ int main() {
     std::cout << "*      *      *\n";
     std::cout << "What do you do?\n";
 
-    char choice1;
+    char choice1 = {};
     
     for (int i = 0; i < 3 && choice1 != 'A' && choice1 != 'B' && choice1 != 'C'; i++) {
 
         std::cout << "Enter A if you ask the Gryphon next to you what the jurors are doing.\n";
         std::cout << "Enter B if you sneak a tart.\n";
         std::cout << "Enter C if you sit and wait for the trial to begin.\n";
-        std::cin >> choice1;
+        if (!(std::cin >> choice1)) return 0;
 
     }
 
@@ -77,13 +77,13 @@ int main() {
     std::cout << "*      *      *\n";
     std::cout << "As the first witness is called, you notice a bit of cake in your pocket. You are still very hungry.\n";
     std::cout << "Do you eat the bit of cake in your pocket?\n";
-    char choice2;
+    char choice2 = {};
     
     for (int i = 0; i < 3 && choice2 != 'A' && choice2 != 'B'; i++) {
 
         std::cout << "Enter A if you eat the cake.\n";
         std::cout << "Enter B if you decide to wait until the trial is over.\n";
-        std::cin >> choice2;
+        if (!(std::cin >> choice2)) return 0;
 
     }
 
@@ -115,13 +115,13 @@ int main() {
     std::cout << "While the Hatter answers nervously, you suddenly feel a very curious sensation — you are growing larger.\n";
     std::cout << "It must have been the cake you ate...\n";
     std::cout << "What do you do?\n";
-    char choice3;
+    char choice3 = {};
     
     for (int i = 0; i < 3 && choice3 != 'A' && choice3 != 'B'; i++) {
 
         std::cout << "Enter A if you get up and leave the court.\n";
         std::cout << "Enter B if you decide to remain where you are as long as there is room for you.\n";
-        std::cin >> choice3;
+        if (!(std::cin >> choice3)) return 0;
 
     }
 
@@ -149,14 +149,14 @@ int main() {
     std::cout << "*      *      *\n";
     std::cout << "In your surprise, what do you do?\n";
 
-    char choice4;
+    char choice4 = {};
     
     for (int i = 0; i < 3 && choice4 != 'A' && choice4 != 'B' && choice4 != 'C'; i++) {
 
         std::cout << "Enter A if you rise up and declare yourself present.\n";
         std::cout << "Enter B if you stay seated and shout 'Here!'.\n";
         std::cout << "Enter C if you do nothing.\n";
-        std::cin >> choice4;
+        if (!(std::cin >> choice4)) return 0;
 
     }
 
@@ -187,14 +187,14 @@ int main() {
     std::cout << "*      *      *\n";
     std::cout << "How do you respond?\n";
 
-    char choice5;
+    char choice5 = {};
 
     for (int i = 0; i < 3 && choice5 != 'A' && choice5 != 'B' && choice5 != 'C'; i++) {
 
         std::cout << "Enter A if you agree to leave the court.\n";
         std::cout << "Enter B if you argue about your height with the King.\n";
         std::cout << "Enter C if you flip over the jury box again and steal a tart.\n";
-        std::cin >> choice5;
+        if (!(std::cin >> choice5)) return 0;
 
     }
 

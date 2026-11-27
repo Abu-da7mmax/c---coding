@@ -176,7 +176,7 @@ int main() {
     display_status(incorrect, answer);
 
     std::cout << "\n\nPlease enter your guess: ";
-    std::cin >> letter;
+    if (!(std::cin >> letter)) return 0;
 
     for (int i = 0; i < codeword.length(); i++) {
 

@@ -8,14 +8,14 @@ double soles;
 
   double dollars;
 std::cout << "Enter number of Colombian Pesos: ";
-std::cin >> pesos;
+if (!(std::cin >> pesos)) return 1;
 
 
 std::cout << "Enter number of Brazilian Reais: ";
-std::cin >> reais;
+if (!(std::cin >> reais)) return 1;
 
 std::cout << "Enter number of Peruvian Soles: ";
-std::cin >> soles;
+if (!(std::cin >> soles)) return 1;
 dollars = 0.00032 * pesos + 0.27 * reais + 0.3 * soles;
 std::cout << "Total USD = $" << dollars << "\n";
 return 0;

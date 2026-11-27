@@ -6,19 +6,23 @@ void calculator() {
     char op;
 
     cout << "Enter expression like 5 + 10: ";
-    cin >> num1 >> op >> num2;
+    if (!(cin >> num1 >> op >> num2)) {
+        cout << "Invalid expression\n";
+        return;
+    }
 
+    const long long left = num1;
     if (op == '+') {
-        cout << num1 + num2 << "\n";
+        cout << left + num2 << "\n";
     } else if (op == '-') {
-        cout << num1 - num2 << "\n";
+        cout << left - num2 << "\n";
     } else if (op == '*') {
-        cout << num1 * num2 << "\n";
+        cout << left * num2 << "\n";
     } else if (op == '/') {
         if (num2 == 0) {
             cout << "Cannot divide by zero" << "\n";
         } else {
-            cout << num1 / num2 << "\n";
+            cout << left / num2 << "\n";
         }
     } else {
         cout << "Invalid operation" << "\n";

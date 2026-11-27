@@ -6,15 +6,15 @@ int main() {
 
     int a,b,c;
     cout << "Enter the first number: ";
-    cin >> a;
+    if (!(cin >> a)) return 1;
     cout << "Enter the second number: ";
-    cin >> b;
+    if (!(cin >> b)) return 1;
     cout << "Enter the third number: ";
-    cin >> c;
-    if (a>b && a>c){
+    if (!(cin >> c)) return 1;
+    if (a>=b && a>=c){
         cout << a << " is the biggest number.";
     }
-    else if (b>a && b>c){
+    else if (b>=a && b>=c){
         cout << b << " is the biggest number";
     }
     else{ cout << c << "is the biggest number buddy";
