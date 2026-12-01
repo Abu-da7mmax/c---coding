@@ -1,0 +1,16 @@
+name: C++ build checks
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Compile representative exercises
+        run: |
+          g++ -std=c++17 -Wall -Wextra -pedantic -fsyntax-only CPP_practice/project/XO_game.cpp
+          g++ -std=c++17 -Wall -Wextra -pedantic -fsyntax-only CPP_practice/project/quadratic_formula.cpp
+          g++ -std=c++17 -Wall -Wextra -pedantic CPP_practice/vectors_returns_and_FUNCS/inline_and_function_three_files/nightm.cpp CPP_practice/vectors_returns_and_FUNCS/inline_and_function_three_files/night.cpp -o /tmp/night-example
