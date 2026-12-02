@@ -13,6 +13,8 @@ g++ -std=c++17 CPP_practice/project/XO_game.cpp -o xo-game
 
 On Windows with MinGW or MSYS2, use `-o xo-game.exe`. Run `./xo-game.exe` in an MSYS2 shell or `.\xo-game.exe` in PowerShell. The checked-in VS Code tasks expect the MSYS2 UCRT64 compiler and debugger at `C:\msys64\ucrt64\bin`.
 
+For a quick tic-tac-toe example, enter 1, 4, 2, 5, 3 in order. Player X wins across the top row.
+
 Most exercises have their own `main()` and are built one at a time. The multi-file example links both source files together.
 
 ```sh
